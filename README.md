@@ -10,7 +10,7 @@ A full-cycle, multi-agent AI platform built for private equity real estate (PERE
 
 | Workflow | Agent | Output |
 |---|---|---|
-| 💬 Natural language portfolio queries | RAG Chat Handler | Instant answers from deals, LPs, news, interactions |
+| 💬 Natural language portfolio queries | RAG Chat Handler | Instant answers from dealsh, LPs, news, interactions |
 | 🤝 LP–Deal matching | LP Matcher | Ranked list of best-fit Limited Partners |
 | 📄 Investment Committee memo | Memo Generator | Professional IC Memo PDF |
 | 📊 LP investor presentation | PPT Generator | Personalized PPTX deck per LP |
@@ -223,7 +223,7 @@ Notebooks in order:
 
 **Maniteja Kurukunda**
 - Email: manitejakurukunda@gmail.com
-- LinkedIn: [in/manitejakurukunda](https://www.linkedin.com/in/manitejakurukunda)
+- LinkedIn: [in/maniteja-kurukunda-64b7011a1](https://www.linkedin.com/in/maniteja-kurukunda-64b7011a1)
 
 ---
 

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PERE Investment Intelligence Platform</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="header-left">
+                <h1>🏛️ AI-Powered Real Estate Investment Intelligence</h1>
+                <span class="subtitle">Market Analysis • Deal Sourcing •  LP Matching • Execution</span>
+            </div>
+            <div class="header-right">
+                <div class="role-switcher">
+                    <button class="role-btn active" id="analystBtn" onclick="switchRole('analyst')">
+                        📊 Analyst
+                    </button>
+                    <button class="role-btn" id="fundraiserBtn" onclick="switchRole('fundraiser')">
+                        🤝 Fundraiser
+                    </button>
+                </div>
+                <div class="current-role-display">
+                    <span id="currentRole">Analyst Mode</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="chat-panel">
+                <div class="chat-header">
+                    <h3>💬 AI Assistant</h3>
+                    <button class="clear-btn" onclick="clearChat()">🔄 Clear</button>
+                </div>
+                <div class="chat-messages" id="chatMessages"></div>
+                <div class="chat-input-wrapper">
+                    <div class="quick-actions" id="quickActions"></div>
+                    <div class="chat-input">
+                        <input type="text" id="userInput" placeholder="Ask about markets, deals, or LPs..." onkeypress="handleKeyPress(event)">
+                        <button class="send-btn" onclick="sendMessage()">▶</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dashboard-panel" id="dashboardPanel">
+                <div class="dashboard-placeholder">
+                    <div class="placeholder-icon">📊</div>
+                    <h2>Investment Dashboard</h2>
+                    <p>Select a market, deal, or LP to view analytics</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="copyright-footer">
+        <p>© 2025 Maniteja Kurukunda. All rights reserved.</p>
+    </div>
+
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loading-spinner">
+            <div class="spinner"></div>
+            <p id="loadingText">Processing...</p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

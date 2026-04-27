@@ -1,0 +1,101 @@
+lp_id,lp_name,lp_type,aum_millions,typical_ticket_size_millions,strategy_preference,geography_preference,sector_preference
+1,Investor Group 1,Endowment,9775,155,Core,Northeast,Data Center
+2,Investor Group 2,Pension Fund,29177,280,Core-Plus,South,Industrial
+3,Investor Group 3,Pension Fund,13769,433,Core-Plus,Northeast,Mixed
+4,Investor Group 4,Insurance Company,906,387,Value-Add,West,Industrial
+5,Investor Group 5,Family Office,7884,105,Value-Add,National,Office
+6,Investor Group 6,Insurance Company,23053,466,Core,National,Retail
+7,Investor Group 7,Sovereign Wealth,24866,238,Value-Add,Northeast,Retail
+8,Investor Group 8,Pension Fund,44536,211,Core-Plus,National,Industrial
+9,Investor Group 9,Endowment,17869,221,Value-Add,South,Office
+10,Investor Group 10,Pension Fund,12295,15,Mixed,Northeast,Retail
+11,Investor Group 11,Endowment,4985,121,Value-Add,Midwest,Office
+12,Investor Group 12,Sovereign Wealth,42169,385,Core-Plus,South,Office
+13,Investor Group 13,Sovereign Wealth,3118,388,Core,South,Data Center
+14,Investor Group 14,Pension Fund,30643,456,Opportunistic,South,Retail
+15,Investor Group 15,Endowment,29925,332,Value-Add,Midwest,Retail
+16,Investor Group 16,Sovereign Wealth,23173,115,Core-Plus,West,Data Center
+17,Investor Group 17,Insurance Company,10103,148,Opportunistic,National,Industrial
+18,Investor Group 18,Insurance Company,40196,308,Opportunistic,Northeast,Data Center
+19,Investor Group 19,Endowment,5868,410,Mixed,West,Retail
+20,Investor Group 20,Pension Fund,5121,105,Opportunistic,Northeast,Retail
+21,Investor Group 21,Sovereign Wealth,15219,397,Core-Plus,National,Mixed
+22,Investor Group 22,Pension Fund,29727,456,Core-Plus,Midwest,Industrial
+23,Investor Group 23,Insurance Company,44394,461,Value-Add,South,Data Center
+24,Investor Group 24,Sovereign Wealth,8066,346,Value-Add,South,Multifamily
+25,Investor Group 25,Pension Fund,12806,306,Value-Add,Midwest,Multifamily
+26,Investor Group 26,Family Office,24542,476,Opportunistic,West,Industrial
+27,Investor Group 27,Endowment,15586,398,Opportunistic,West,Data Center
+28,Investor Group 28,Endowment,17887,425,Mixed,Northeast,Data Center
+29,Investor Group 29,Family Office,27542,223,Value-Add,Midwest,Office
+30,Investor Group 30,Insurance Company,24388,463,Core,West,Retail
+31,Investor Group 31,Sovereign Wealth,27014,300,Mixed,Midwest,Hospitality
+32,Investor Group 32,Endowment,18823,31,Core,National,Mixed
+33,Investor Group 33,Family Office,18519,202,Opportunistic,South,Industrial
+34,Investor Group 34,Family Office,10390,477,Mixed,South,Hospitality
+35,Investor Group 35,Insurance Company,41363,159,Mixed,South,Hospitality
+36,Investor Group 36,Insurance Company,45987,377,Core-Plus,Midwest,Industrial
+37,Investor Group 37,Pension Fund,10783,256,Opportunistic,Midwest,Data Center
+38,Investor Group 38,Endowment,18779,276,Opportunistic,Northeast,Industrial
+39,Investor Group 39,Pension Fund,47499,470,Mixed,South,Hospitality
+40,Investor Group 40,Family Office,23408,260,Opportunistic,Northeast,Retail
+41,Investor Group 41,Sovereign Wealth,47966,499,Mixed,South,Mixed
+42,Investor Group 42,Sovereign Wealth,38452,12,Core-Plus,Northeast,Mixed
+43,Investor Group 43,Insurance Company,35670,402,Mixed,Northeast,Retail
+44,Investor Group 44,Sovereign Wealth,38163,325,Opportunistic,National,Retail
+45,Investor Group 45,Sovereign Wealth,44672,85,Opportunistic,Northeast,Data Center
+46,Investor Group 46,Sovereign Wealth,48429,96,Mixed,Midwest,Multifamily
+47,Investor Group 47,Family Office,9843,279,Mixed,Northeast,Industrial
+48,Investor Group 48,Sovereign Wealth,11137,234,Mixed,South,Mixed
+49,Investor Group 49,Sovereign Wealth,35224,27,Value-Add,Northeast,Retail
+50,Investor Group 50,Sovereign Wealth,40291,122,Opportunistic,West,Industrial
+51,Investor Group 51,Pension Fund,29634,260,Opportunistic,South,Mixed
+52,Investor Group 52,Family Office,47330,242,Value-Add,West,Retail
+53,Investor Group 53,Insurance Company,47601,338,Mixed,South,Mixed
+54,Investor Group 54,Pension Fund,4407,288,Core-Plus,Midwest,Data Center
+55,Investor Group 55,Endowment,34075,211,Mixed,Midwest,Multifamily
+56,Investor Group 56,Family Office,47299,92,Mixed,Midwest,Multifamily
+57,Investor Group 57,Family Office,5327,134,Value-Add,West,Retail
+58,Investor Group 58,Endowment,31107,184,Opportunistic,National,Mixed
+59,Investor Group 59,Endowment,14199,78,Mixed,South,Data Center
+60,Investor Group 60,Endowment,37792,56,Opportunistic,Midwest,Office
+61,Investor Group 61,Insurance Company,48461,381,Core,South,Industrial
+62,Investor Group 62,Sovereign Wealth,26383,265,Opportunistic,West,Industrial
+63,Investor Group 63,Family Office,49491,224,Core-Plus,National,Hospitality
+64,Investor Group 64,Sovereign Wealth,5813,39,Core-Plus,West,Data Center
+65,Investor Group 65,Sovereign Wealth,14098,290,Mixed,South,Mixed
+66,Investor Group 66,Endowment,46326,421,Opportunistic,National,Hospitality
+67,Investor Group 67,Insurance Company,29307,491,Mixed,National,Retail
+68,Investor Group 68,Pension Fund,5387,246,Value-Add,West,Mixed
+69,Investor Group 69,Insurance Company,4354,257,Core-Plus,Midwest,Hospitality
+70,Investor Group 70,Sovereign Wealth,45726,377,Mixed,South,Multifamily
+71,Investor Group 71,Insurance Company,15036,34,Value-Add,Northeast,Industrial
+72,Investor Group 72,Endowment,4058,83,Mixed,Northeast,Mixed
+73,Investor Group 73,Pension Fund,10272,215,Opportunistic,West,Hospitality
+74,Investor Group 74,Endowment,36843,499,Opportunistic,South,Multifamily
+75,Investor Group 75,Pension Fund,35686,323,Opportunistic,South,Data Center
+76,Investor Group 76,Sovereign Wealth,37466,103,Opportunistic,West,Hospitality
+77,Investor Group 77,Pension Fund,34269,384,Core,South,Retail
+78,Investor Group 78,Pension Fund,40387,136,Value-Add,Midwest,Retail
+79,Investor Group 79,Pension Fund,19729,434,Value-Add,West,Retail
+80,Investor Group 80,Insurance Company,10173,34,Opportunistic,Midwest,Mixed
+81,Investor Group 81,Insurance Company,28377,343,Core,South,Industrial
+82,Investor Group 82,Sovereign Wealth,32101,364,Opportunistic,West,Hospitality
+83,Investor Group 83,Pension Fund,38584,125,Core,South,Data Center
+84,Investor Group 84,Family Office,16744,57,Opportunistic,West,Hospitality
+85,Investor Group 85,Sovereign Wealth,27856,235,Core-Plus,South,Industrial
+86,Investor Group 86,Pension Fund,17306,275,Core-Plus,Midwest,Multifamily
+87,Investor Group 87,Pension Fund,23599,108,Mixed,Midwest,Industrial
+88,Investor Group 88,Insurance Company,45141,468,Opportunistic,South,Retail
+89,Investor Group 89,Sovereign Wealth,37534,20,Value-Add,West,Mixed
+90,Investor Group 90,Pension Fund,40817,94,Mixed,Northeast,Multifamily
+91,Investor Group 91,Pension Fund,19594,414,Core-Plus,Midwest,Mixed
+92,Investor Group 92,Sovereign Wealth,11089,223,Opportunistic,Midwest,Retail
+93,Investor Group 93,Family Office,2157,182,Mixed,Northeast,Office
+94,Investor Group 94,Sovereign Wealth,33264,400,Opportunistic,South,Industrial
+95,Investor Group 95,Sovereign Wealth,40031,218,Core-Plus,West,Industrial
+96,Investor Group 96,Family Office,3664,457,Mixed,South,Data Center
+97,Investor Group 97,Sovereign Wealth,28042,391,Core-Plus,National,Hospitality
+98,Investor Group 98,Pension Fund,18937,73,Core,Midwest,Multifamily
+99,Investor Group 99,Sovereign Wealth,41747,267,Core-Plus,National,Mixed
+100,Investor Group 100,Family Office,39005,341,Opportunistic,Midwest,Multifamily

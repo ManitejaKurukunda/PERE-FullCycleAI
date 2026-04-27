@@ -1,0 +1,4 @@
+user_id,username,full_name,email,role,created_date
+1,analyst_john,John Anderson,john.a@fakepere.com,Analyst,2024-01-15
+2,fundraiser_sarah,Sarah Mitchell,sarah.m@fakepere.com,Fundraiser,2024-01-15
+3,executive_mike,Mike Roberts,mike.r@fakepere.com,Executive,2024-01-15
